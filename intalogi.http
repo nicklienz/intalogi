@@ -1,0 +1,6 @@
+@intalogi_HostAddress = http://localhost:5017
+
+GET {{intalogi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
